@@ -1,10 +1,10 @@
-# Hanzi Trainer privacy policy
+# Hanzi Practice privacy policy
 
-Last updated: 23 November 2026
+Last updated: 29 November 2026
 
-Hanzi Trainer stores your data on your device. We have no server for this app and we don't track your progress. There is no account, no advertising and no analytics of how you study.
+Hanzi Practice stores your data on your device. We have no server for this app and we don't track your progress. There is no account, no advertising and no analytics of how you study.
 
-Hanzi Trainer is developed by Przemysław Broda, who is the data controller. In this policy, "we" means Przemysław Broda. You can reach us at the address under Contact.
+Hanzi Practice is developed by Przemysław Broda, who is the data controller. In this policy, "we" means Przemysław Broda. You can reach us at the address under Contact.
 
 ## What stays with you
 
