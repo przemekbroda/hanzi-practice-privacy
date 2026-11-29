@@ -12,7 +12,7 @@ Your decks, characters, mnemonics, notes, example words, reviews, progress and s
 
 - What you write on the screen is checked on your device.
 - Reminders are scheduled by your device, without a push service.
-- A backup or character file that you export goes where you choose to send it.
+- A backup that you export goes where you choose to send it.
 
 ## Backups made by your phone
 
